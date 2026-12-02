@@ -1,0 +1,10 @@
+include ../data/categories
+section#store.o-container.c-section
+  h2 Browse Nothing #[br] products by category
+  each category, i in categories
+    article.c-category
+      .o-grid.c-category__images(class={'c-category__images--reverse': i===1})
+        each image in category.images
+          +picture(image, category.title+' — '+image.split('-')[1]+' view', image.endsWith('wide')?'(min-width: 1260px) 672px, 60vw':'(min-width: 1260px) 324px, 40vw')
+      h3= category.title
+  a.c-button.c-button--catalog(href="https://nothing.tech/collections/all") View all

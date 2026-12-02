@@ -1,0 +1,11 @@
+mixin picture(name, alt, sizes, wide=false)
+  - const widths = wide ? [640, 1260, 1920] : [320, 640]
+  - const sources = (asset, format) => widths.map(w => './images/'+asset+'-'+w+'.'+format+' '+w+'w').join(', ')
+  picture
+    if name === 'hero-wide'
+      each crop in [{media:'(max-width: 743px)',name:'hero-small'}, {media:'(max-width: 1259px)',name:'hero-medium'}]
+        each format in ['avif','webp','jpg']
+          source(media=crop.media type='image/'+(format==='jpg'?'jpeg':format) srcset=sources(crop.name, format) sizes=sizes)
+    each format in ['avif','webp']
+      source(type='image/'+format srcset=sources(name, format) sizes=sizes)
+    img(src='./images/'+name+'-'+widths[0]+'.jpg' srcset=sources(name,'jpg') sizes=sizes width=wide?1260:640 height=wide?720:640 alt=alt loading=name==='hero-wide'?'eager':'lazy' fetchpriority=name==='hero-wide'?'high':undefined decoding="async")

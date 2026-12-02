@@ -1,0 +1,24 @@
+header#top.c-hero
+  +picture('hero-wide', 'A Nothing phone held in front of a face', '100vw', true)
+  .o-container.c-hero__inner
+    .c-header
+      a.c-header__logo(href="#top" aria-label="Nothing home")
+        include ../icons/logo.svg
+      a.c-header__phone(href="tel:+12345555555" aria-label="Call Nothing")
+        span +1 234 5555-55-55
+        include ../icons/phone.svg
+      a.c-header__toggle(href="#menu" aria-label="Open menu")
+        include ../icons/menu.svg
+    h1.c-hero__title Bring joy back #[br] to the everyday
+nav#menu.c-menu(aria-label="Main navigation" tabindex="-1")
+  .o-container
+    .c-header
+      a.c-header__logo(href="#top" aria-label="Nothing home")
+        include ../icons/logo.svg
+      a.c-header__toggle(href="#top" aria-label="Close menu")
+        include ../icons/close.svg
+    ul.c-menu__links
+      each item in [{text:'Products',url:'#recommended'}, {text:'Store',url:'#store'}, {text:'Login',url:'https://nothing.tech/account/login'}, {text:'Cart(0)',url:'https://nothing.tech/cart'}]
+        li: a(href=item.url)= item.text
+    a.c-menu__number(href="tel:+12345555555") +1 234 5555-55-55
+    a.c-menu__order(href="tel:+12345555555") Call to order
