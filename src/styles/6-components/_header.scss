@@ -37,20 +37,21 @@
 
   &__phone {
     position: relative;
+  }
 
-    .c-header__number {
-      position: absolute;
-      right: calc(100% + 8px);
-      white-space: nowrap;
-      opacity: 0;
-      font: 700 12px var(--font-heading);
-      letter-spacing: 2px;
-    }
+  &__number {
+    position: absolute;
+    right: calc(100% + 8px);
+    white-space: nowrap;
+    opacity: var(--phone-visible, 0);
+    pointer-events: none;
+    font: 700 12px var(--font-heading);
+    letter-spacing: 2px;
   }
 
   @include m.at(tablet) {
-    &__phone:is(:hover, :focus-visible) .c-header__number {
-      opacity: 1;
+    &__phone:is(:hover, :focus-visible) {
+      --phone-visible: 1;
     }
   }
 
