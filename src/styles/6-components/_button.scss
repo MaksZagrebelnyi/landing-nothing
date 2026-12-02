@@ -1,0 +1,2 @@
+@use '../2-tools/media' as m;
+.c-button {display:grid;place-items:center;width:100%;min-height:56px;border:2px solid var(--ink);border-radius:8px;background:var(--ink);color:white;font:700 16px 'Space Grotesk',sans-serif;cursor:pointer;&:hover {color:var(--ink);background:var(--field);} &:active {color:white;background:#111;} &--catalog {@include m.at(desktop){max-width:324px;}}}

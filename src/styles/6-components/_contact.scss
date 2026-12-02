@@ -1,0 +1,2 @@
+@use '../2-tools/media' as m;
+.c-contact {padding-bottom:64px;@include m.at(tablet){padding-bottom:120px;} &__form,&__info {grid-column:1/-1;} &__form {display:grid;gap:16px;align-content:start;} &__info {font-style:normal;margin-top:24px;} dt {font-size:14px;color:#686868;margin-bottom:8px;} dd+dt {margin-top:24px;} a:hover {text-decoration:underline;} @include m.at(desktop){&__form {grid-column:1/span 5;} &__info {grid-column:7/-1;margin-top:0;}}}

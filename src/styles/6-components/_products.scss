@@ -1,0 +1,2 @@
+@use '../2-tools/media' as m;
+.c-products {row-gap:40px; @include m.at(tablet){row-gap:56px;} @include m.at(desktop){align-items:stretch;}}

@@ -1,0 +1,6 @@
+@use '../2-tools/media' as m;
+.c-category {margin-bottom:40px;@include m.at(tablet){margin-bottom:56px;} h3 {margin-top:16px;@include m.at(tablet){font-size:24px;}}
+&__images {picture {min-width:0;} img {height:100%;object-fit:cover;} aspect-ratio:280/130;
+@include m.at(tablet){grid-template-columns:2.13fr 1fr;aspect-ratio:600/184;}
+@include m.at(desktop){grid-template-columns:672fr 324fr;aspect-ratio:1020/324;} }
+&__images--reverse {@include m.at(tablet){grid-template-columns:1fr 2.13fr;} @include m.at(desktop){grid-template-columns:324fr 672fr;}}}

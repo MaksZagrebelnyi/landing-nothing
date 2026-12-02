@@ -1,0 +1,2 @@
+@use '../2-tools/media' as m;
+.c-product-card {grid-column:1/-1;display:flex;flex-direction:column;align-items:flex-start; @include m.at(desktop){grid-column:span 4;} img {aspect-ratio:1;object-fit:cover;} h3 {margin-top:24px;} &__description {margin:8px 0 12px;max-width:30ch;} strong {margin-top:auto;} }
