@@ -4,7 +4,14 @@ section#recommended.o-container.c-section
   .o-grid.c-products
     each product in products
       article.c-product-card
-        +picture(product.image, product.name, '(min-width: 1260px) 324px, (min-width: 744px) 600px, calc(100vw - 40px)')
+        +picture(
+          product.image,
+          product.name,
+          '(min-width: 1260px) 324px, (min-width: 744px) 600px, calc(100vw - 40px)',
+        )
         h3= product.name
-        p.c-product-card__description= product.description
+        p.c-product-card__description
+          if product.intro
+            span.c-product-card__intro= product.intro
+          = product.description
         strong= product.price

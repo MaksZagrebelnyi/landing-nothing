@@ -1,2 +1,37 @@
 @use '../2-tools/media' as m;
-.c-about {margin-top:48px;row-gap:24px;@include m.at(tablet){margin-top:56px;} h2,&__copy {grid-column:1/-1;} h2 {margin-bottom:0;} p+p {margin-top:22px;} @include m.at(tablet){h2,&__copy {grid-column:span 3;}} @include m.at(desktop){h2,&__copy {grid-column:span 6;}}}
+
+.c-about {
+  margin-top: 48px;
+  row-gap: 24px;
+
+  @include m.at(tablet) {
+    margin-top: 56px;
+  }
+
+  h2,
+  &__copy {
+    grid-column: 1/-1;
+  }
+
+  h2 {
+    margin-bottom: 0;
+  }
+
+  p + p {
+    margin-top: 22px;
+  }
+
+  @include m.at(tablet) {
+    h2,
+    &__copy {
+      grid-column: span 3;
+    }
+  }
+
+  @include m.at(desktop) {
+    h2,
+    &__copy {
+      grid-column: span 6;
+    }
+  }
+}

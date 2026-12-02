@@ -1,3 +1,8 @@
 @use 'sass:map';
 @use '../1-settings/tokens';
-@mixin at($device) { @media (min-width: map.get(tokens.$breakpoints,$device)) { @content; } }
+
+@mixin at($device) {
+  @media (min-width: map.get(tokens.$breakpoints,$device)) {
+    @content;
+  }
+}

@@ -1,8 +1,62 @@
 @use '../2-tools/media' as m;
-.c-header {display:flex;align-items:center;gap:24px;height:72px; @include m.at(tablet){height:96px;gap:32px;}
-svg {display:block;width:100%;height:100%;} &__logo {width:128px;margin-right:auto;@include m.at(tablet){width:172px;}}
-&__phone,&__toggle {width:24px;height:24px;display:grid;place-items:center;padding:2px;}
-&__phone {position:relative;span {position:absolute;right:calc(100% + 8px);white-space:nowrap;opacity:0;font:700 12px 'Space Grotesk',sans-serif;letter-spacing:2px;}}
-@include m.at(tablet){&__phone:is(:hover,:focus-visible) span {opacity:1;}}
-&__toggle:hover {transform:scaleX(.85);}
+
+.c-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  height: 72px;
+
+  @include m.at(tablet) {
+    height: 96px;
+    gap: 32px;
+  }
+
+  svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__logo {
+    width: 128px;
+    margin-right: auto;
+
+    @include m.at(tablet) {
+      width: 172px;
+    }
+  }
+
+  &__phone,
+  &__toggle {
+    width: 24px;
+    height: 24px;
+    display: grid;
+    place-items: center;
+    padding: 2px;
+  }
+
+  &__phone {
+    position: relative;
+
+    span {
+      position: absolute;
+      right: calc(100% + 8px);
+      white-space: nowrap;
+      opacity: 0;
+      font:
+        700 12px 'Space Grotesk',
+        sans-serif;
+      letter-spacing: 2px;
+    }
+  }
+
+  @include m.at(tablet) {
+    &__phone:is(:hover, :focus-visible) span {
+      opacity: 1;
+    }
+  }
+
+  &__toggle:hover {
+    transform: scaleX(0.85);
+  }
 }

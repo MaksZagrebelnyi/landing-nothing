@@ -1,2 +1,23 @@
 @use '../2-tools/media' as m;
-.c-banner {height:200px;@include m.at(tablet){height:400px;} @include m.at(desktop){height:460px;} picture,img {height:100%;object-fit:cover;}}
+
+.c-banner {
+  height: 200px;
+
+  @include m.at(tablet) {
+    height: 400px;
+  }
+
+  @include m.at(desktop) {
+    height: 460px;
+  }
+
+  picture,
+  img {
+    height: 100%;
+    object-fit: cover;
+
+    @include m.at(desktop) {
+      object-position: center bottom;
+    }
+  }
+}

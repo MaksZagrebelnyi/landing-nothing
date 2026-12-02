@@ -1,11 +1,94 @@
 @use '../1-settings/tokens';
 @use '../2-tools/media' as m;
-@font-face {font-family: 'Space Grotesk';src:url('@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff2') format('woff2'); font-weight:700; font-display:swap;}
-@font-face {font-family: 'Space Mono';src:url('@fontsource/space-mono/files/space-mono-latin-400-normal.woff2') format('woff2');font-weight:400;font-display:swap;}
-:root {@each $name,$color in tokens.$colors {--#{$name}: #{$color};} --gap:20px; --side:20px; --cols:2; --section:64px;
-@include m.at(tablet) {--gap:24px;--side:72px;--cols:6;--section:120px;}
-@include m.at(desktop){--side:120px;--cols:12;}}
-body {color:var(--ink);font:16px/1.4 'Space Mono', monospace;}
-h1,h2,h3,strong,button {font-family:'Space Grotesk',sans-serif;font-weight:700;}
-h2 {font-size:32px;line-height:1;letter-spacing:-1.5px;margin-bottom:48px; @include m.at(tablet){font-size:40px;margin-bottom:56px;} @include m.at(desktop){font-size:48px;}}
-h3 {font-size:18px;line-height:1.4;} img,picture {display:block;width:100%;} a {color:inherit;text-decoration:none;} :focus-visible {outline:3px solid #365aa9;outline-offset:3px;}
+
+@font-face {
+  font-family: 'Space Grotesk';
+  src: url('@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff2')
+    format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Space Mono';
+  src: url('@fontsource/space-mono/files/space-mono-latin-400-normal.woff2')
+    format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  @each $name, $color in tokens.$colors {
+    --#{$name}: #{$color};
+  }
+
+  --gap: 20px;
+  --side: 20px;
+  --cols: 2;
+  --section: 64px;
+
+  @include m.at(tablet) {
+    --gap: 24px;
+    --side: 72px;
+    --cols: 6;
+    --section: 120px;
+  }
+
+  @include m.at(desktop) {
+    --side: 120px;
+    --cols: 12;
+  }
+}
+
+body {
+  color: var(--ink);
+  font:
+    16px/1.4 'Space Mono',
+    monospace;
+}
+
+h1,
+h2,
+h3,
+strong,
+button {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 32px;
+  line-height: 1;
+  letter-spacing: -1.5px;
+  margin-bottom: 48px;
+
+  @include m.at(tablet) {
+    font-size: 40px;
+    margin-bottom: 56px;
+  }
+
+  @include m.at(desktop) {
+    font-size: 48px;
+  }
+}
+
+h3 {
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+img,
+picture {
+  display: block;
+  width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 3px solid #365aa9;
+  outline-offset: 3px;
+}
