@@ -2,7 +2,9 @@ mixin picture(name, alt, sizes, wide = false)
   - const widths = wide ? [640, 1260, 1920] : [320, 640];
   - const sources = (asset, format) => widths.map((w) => '/src/assets/images/' + asset + '-' + w + '.' + format + ' ' + w + 'w').join(', ');
   - const component = wide ? (name === 'texture' ? 'c-banner' : 'c-hero') : /^(all|audio|accessories)-/.test(name) ? 'c-category' : 'c-product-card';
-  picture(class=component + '__picture')
+  picture(
+    class=[component + '__picture', { 'c-category__picture--wide': component === 'c-category' && name.endsWith('-wide') }]
+  )
     if name === 'hero-wide'
       -
         const cropItems = [

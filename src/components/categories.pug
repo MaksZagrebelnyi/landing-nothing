@@ -1,9 +1,9 @@
 include ../data/categories
-section#store.o-container.c-section
-  h2.c-category__title Browse Nothing products by category
-  each category, i in categories
-    article.c-category
-      .o-grid.c-category__images(class={ 'c-category__images--reverse': i === 1 })
+section#store.o-container.c-section.c-catalog
+  h2.c-catalog__title Browse Nothing products by category
+  each category in categories
+    article.c-category.c-catalog__item
+      .o-grid
         each image in category.images
           +picture(
             image,

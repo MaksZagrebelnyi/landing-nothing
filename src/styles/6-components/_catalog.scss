@@ -1,0 +1,20 @@
+@use '../2-tools/media' as m;
+
+.c-catalog {
+  &__title {
+    max-width: 12ch;
+
+    @include m.at(tablet) {
+      max-width: 21ch;
+    }
+
+    @include m.at(desktop) {
+      max-width: 19ch;
+      margin-bottom: 64px;
+    }
+  }
+
+  &__item {
+    margin-bottom: var(--catalog-gap);
+  }
+}
