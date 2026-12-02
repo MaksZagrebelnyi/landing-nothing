@@ -10,7 +10,7 @@ header#top.c-hero
       a.c-header__logo(href='#top', aria-label='Nothing home')
         include ../icons/logo.svg
       a.c-header__phone(href='tel:+12345555555', aria-label='Call Nothing')
-        span +1 234 5555-55-55
+        span.c-header__number +1 234 5555-55-55
         include ../icons/phone.svg
       a.c-header__toggle(href='#menu', aria-label='Open menu')
         include ../icons/menu.svg
@@ -31,6 +31,6 @@ nav#menu.c-menu(aria-label='Main navigation', tabindex='-1')
           { text: 'Cart(0)', url: 'https://nothing.tech/cart' },
         ]
       each item in itemItems
-        li: a(href=item.url)= item.text
+        li: a.c-menu__link(href=item.url)= item.text
     a.c-menu__number(href='tel:+12345555555') +1 234 5555-55-55
     a.c-menu__order(href='tel:+12345555555') Call to order

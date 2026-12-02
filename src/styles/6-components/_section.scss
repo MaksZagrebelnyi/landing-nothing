@@ -1,13 +1,13 @@
 @use '../2-tools/media' as m;
 
-.c-section + .c-section {
-  margin-top: 96px;
-
-  @include m.at(tablet) {
-    margin-top: 120px;
-  }
-}
-
 .c-section {
   margin-top: var(--section);
+
+  & + & {
+    margin-top: 96px;
+
+    @include m.at(tablet) {
+      margin-top: 120px;
+    }
+  }
 }

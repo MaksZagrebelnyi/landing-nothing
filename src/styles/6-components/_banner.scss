@@ -11,8 +11,8 @@
     height: 460px;
   }
 
-  picture,
-  img {
+  &__picture,
+  &__image {
     height: 100%;
     object-fit: cover;
 

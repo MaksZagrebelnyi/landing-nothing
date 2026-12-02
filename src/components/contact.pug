@@ -26,9 +26,9 @@ section#contact.o-container.c-section.c-contact
       button.c-button(type='submit') Send
     address.c-contact__info
       dl
-        dt Phone
-        dd: a(href='tel:+12345555555') +1 234 5555-55-55
-        dt Email
-        dd: a(href='mailto:hello@nothing.com') hello@nothing.com
-        dt Address
-        dd 400 first ave.#[br] suite 700#[br] Minneapolis, MN 55401
+        dt.c-contact__label Phone
+        dd.c-contact__detail: a.c-contact__link(href='tel:+12345555555') +1 234 5555-55-55
+        dt.c-contact__label Email
+        dd.c-contact__detail: a.c-contact__link(href='mailto:hello@nothing.com') hello@nothing.com
+        dt.c-contact__label Address
+        dd.c-contact__detail 400 first ave.#[br] suite 700#[br] Minneapolis, MN 55401

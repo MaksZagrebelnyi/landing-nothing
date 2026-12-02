@@ -12,8 +12,8 @@
     height: 720px;
   }
 
-  > picture,
-  img {
+  &__picture,
+  &__image {
     position: absolute;
     inset: 0;
     height: 100%;

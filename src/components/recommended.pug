@@ -9,9 +9,9 @@ section#recommended.o-container.c-section
           product.name,
           '(min-width: 1260px) 324px, (min-width: 744px) 600px, calc(100vw - 40px)',
         )
-        h3= product.name
+        h3.c-product-card__title= product.name
         p.c-product-card__description
           if product.intro
             span.c-product-card__intro= product.intro
           = product.description
-        strong= product.price
+        strong.c-product-card__price= product.price

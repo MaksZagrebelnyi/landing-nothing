@@ -15,7 +15,7 @@
     {
       "files": ["src/styles/7-utilities/**/*.scss"],
       "rules": {
-        "declaration-no-important": false
+        "declaration-no-important": null
       }
     }
   ]

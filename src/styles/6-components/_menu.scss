@@ -21,7 +21,7 @@
     line-height: 30px;
   }
 
-  &__links a:hover,
+  &__link:hover,
   &__order {
     text-decoration: underline;
     text-underline-offset: 6px;
@@ -38,4 +38,8 @@
 
 body:has(.c-menu:target) {
   overflow: hidden;
+
+  > :is(header, main, footer) {
+    visibility: hidden;
+  }
 }

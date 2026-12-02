@@ -14,13 +14,13 @@
     }
   }
 
-  img {
+  &__image {
     height: auto;
     aspect-ratio: 1;
     object-fit: cover;
   }
 
-  h3 {
+  &__title {
     margin-top: 24px;
   }
 
@@ -28,7 +28,7 @@
     margin: 8px 0 12px;
   }
 
-  strong {
+  &__price {
     margin-top: auto;
   }
 }
