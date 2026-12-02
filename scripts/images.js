@@ -1,7 +1,7 @@
 import { mkdir, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import sharp from 'sharp';
-await mkdir('public/images', { recursive: true });
+await mkdir('src/assets/images', { recursive: true });
 for (const file of await readdir('originals')) {
   const name = path.parse(file).name;
   const wide = name.startsWith('hero-') || name === 'texture';
@@ -10,7 +10,7 @@ for (const file of await readdir('originals')) {
       await sharp(path.join('originals', file))
         .resize({ width })
         .toFormat(format === 'jpg' ? 'jpeg' : format, { quality: 75 })
-        .toFile(`public/images/${name}-${width}.${format}`);
+        .toFile(`src/assets/images/${name}-${width}.${format}`);
     }
   }
 }
