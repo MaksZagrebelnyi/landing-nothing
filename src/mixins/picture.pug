@@ -16,6 +16,14 @@ mixin picture(name, alt, sizes, wide = false)
             srcset=sources(crop.name, format),
             sizes=sizes
           )
+    if /^(all|audio|accessories)-/.test(name)
+      each format in ['avif', 'webp', 'jpg']
+        source(
+          media='(max-width: 743px)',
+          type='image/' + (format === 'jpg' ? 'jpeg' : format),
+          srcset=sources(name + '-mobile', format),
+          sizes=sizes
+        )
     each format in ['avif', 'webp']
       source(type='image/' + format, srcset=sources(name, format), sizes=sizes)
     img(

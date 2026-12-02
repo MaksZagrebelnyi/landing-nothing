@@ -1,6 +1,12 @@
 @use '../2-tools/media' as m;
 
 .c-contact {
+  margin-top: 96px;
+
+  @include m.at(tablet) {
+    margin-top: 120px;
+  }
+
   padding-bottom: 64px;
 
   @include m.at(tablet) {
@@ -20,7 +26,11 @@
 
   &__info {
     font-style: normal;
-    margin-top: 24px;
+    margin-top: 28px;
+
+    @include m.at(tablet) {
+      margin-top: 56px;
+    }
   }
 
   dt {

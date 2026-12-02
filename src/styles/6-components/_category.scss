@@ -10,6 +10,7 @@
 
     @include m.at(desktop) {
       max-width: 19ch;
+      margin-bottom: 64px;
     }
   }
 
@@ -30,6 +31,7 @@
   &__images {
     picture {
       min-width: 0;
+      min-height: 0;
     }
 
     img {
@@ -37,6 +39,7 @@
       object-fit: cover;
     }
 
+    grid-template-rows: minmax(0, 1fr);
     aspect-ratio: 280/130;
 
     @include m.at(tablet) {
