@@ -1,0 +1,56 @@
+{
+  "all-wide-mobile": {
+    "x": 150,
+    "y": -24,
+    "size": 385,
+    "background": "#dbdddf"
+  },
+  "all-small-mobile": {
+    "x": 263,
+    "y": 0,
+    "size": 675,
+    "background": "#e4e6e8"
+  },
+  "audio-small-mobile": {
+    "x": 8,
+    "y": 307,
+    "size": 1580,
+    "background": "#e4e6e8"
+  },
+  "audio-wide-mobile": {
+    "x": 162,
+    "y": 0,
+    "size": 1269,
+    "background": "#e4e6e8"
+  },
+  "accessories-wide-mobile": {
+    "x": 161,
+    "y": 0,
+    "size": 1269,
+    "background": "#e4e6e8"
+  },
+  "accessories-small-mobile": {
+    "x": -172,
+    "y": 233,
+    "size": 1893,
+    "background": "#e4e6e8"
+  },
+  "phone": {
+    "x": 0,
+    "y": 16,
+    "size": 750,
+    "background": "#e4e6e8"
+  },
+  "ear": {
+    "x": 209,
+    "y": 0,
+    "size": 1685,
+    "background": "#e4e6e8"
+  },
+  "stick": {
+    "x": 0,
+    "y": 1,
+    "size": 750,
+    "background": "#e4e6e8"
+  }
+}
