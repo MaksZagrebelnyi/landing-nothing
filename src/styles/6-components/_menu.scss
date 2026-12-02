@@ -4,8 +4,8 @@
   inset: 0;
   z-index: 2;
   overflow: auto;
-  background: #e5e6e8;
-  font-family: 'Space Grotesk', sans-serif;
+  background: var(--menu);
+  font-family: var(--font-heading);
   font-weight: 700;
 
   &:target {

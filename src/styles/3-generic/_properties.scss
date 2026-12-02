@@ -1,0 +1,29 @@
+@use 'sass:map';
+@use '../1-settings/tokens';
+@use '../2-tools/media' as m;
+
+:root {
+  --radius: #{tokens.$radius};
+  --tracking: #{tokens.$tracking};
+  --content-width: #{tokens.$content-width};
+
+  @each $name, $color in tokens.$colors {
+    --#{$name}: #{$color};
+  }
+
+  @each $name, $stack in tokens.$fonts {
+    --font-#{$name}: #{$stack};
+  }
+
+  @each $name, $value in map.get(tokens.$layout, mobile) {
+    --#{$name}: #{$value};
+  }
+
+  @each $device in tablet, desktop {
+    @include m.at($device) {
+      @each $name, $value in map.get(tokens.$layout, $device) {
+        --#{$name}: #{$value};
+      }
+    }
+  }
+}

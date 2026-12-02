@@ -3,19 +3,17 @@
   height: 48px;
   background: var(--field);
   color: var(--ink);
-  border-radius: 8px;
+  border-radius: var(--radius);
   border: 1px solid transparent;
   padding: 14px 16px;
-  font:
-    14px/20px 'Space Mono',
-    monospace;
+  font: 14px/20px var(--font-body);
 
   &:hover {
-    border-color: #d5d7de;
+    border-color: var(--border);
   }
 
   &:not(:placeholder-shown) {
-    color: #171717;
+    color: var(--filled);
   }
 
   &:focus-visible {
@@ -23,7 +21,7 @@
   }
 
   &:user-invalid {
-    border-color: #ad1825;
+    border-color: var(--error);
   }
 
   &--message {

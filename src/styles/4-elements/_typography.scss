@@ -1,50 +1,8 @@
-@use '../1-settings/tokens';
 @use '../2-tools/media' as m;
-
-@font-face {
-  font-family: 'Space Grotesk';
-  src: url('@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff2')
-    format('woff2');
-  font-weight: 700;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Space Mono';
-  src: url('@fontsource/space-mono/files/space-mono-latin-400-normal.woff2')
-    format('woff2');
-  font-weight: 400;
-  font-display: swap;
-}
-
-:root {
-  @each $name, $color in tokens.$colors {
-    --#{$name}: #{$color};
-  }
-
-  --gap: 20px;
-  --side: 20px;
-  --cols: 2;
-  --section: 64px;
-
-  @include m.at(tablet) {
-    --gap: 24px;
-    --side: 72px;
-    --cols: 6;
-    --section: 120px;
-  }
-
-  @include m.at(desktop) {
-    --side: 120px;
-    --cols: 12;
-  }
-}
 
 body {
   color: var(--ink);
-  font:
-    16px/22px 'Space Mono',
-    monospace;
+  font: 16px/22px var(--font-body);
 }
 
 h1,
@@ -52,14 +10,14 @@ h2,
 h3,
 strong,
 button {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-heading);
   font-weight: 700;
 }
 
 h2 {
   font-size: 32px;
   line-height: 1;
-  letter-spacing: -1.5px;
+  letter-spacing: var(--tracking);
   margin-bottom: 48px;
 
   @include m.at(tablet) {
@@ -89,6 +47,6 @@ a {
 }
 
 :focus-visible {
-  outline: 3px solid #365aa9;
+  outline: 3px solid var(--focus);
   outline-offset: 3px;
 }

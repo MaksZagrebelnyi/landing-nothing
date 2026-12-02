@@ -2,15 +2,7 @@
 
 .c-hero {
   position: relative;
-  height: 568px;
-
-  @include m.at(tablet) {
-    height: 992px;
-  }
-
-  @include m.at(desktop) {
-    height: 720px;
-  }
+  height: var(--hero);
 
   &__picture,
   &__image {
@@ -32,7 +24,7 @@
     max-width: 12ch;
     font-size: 36px;
     line-height: 1;
-    letter-spacing: -1.5px;
+    letter-spacing: var(--tracking);
     padding-bottom: 40px;
 
     @include m.at(tablet) {

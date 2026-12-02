@@ -1,0 +1,15 @@
+@font-face {
+  font-family: 'Space Grotesk';
+  src: url('@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff2')
+    format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Space Mono';
+  src: url('@fontsource/space-mono/files/space-mono-latin-400-normal.woff2')
+    format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}

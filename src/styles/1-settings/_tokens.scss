@@ -6,5 +6,50 @@ $colors: (
   ink: #292929,
   paper: #fff,
   field: #f8f8fa,
-  muted: #787878,
+  muted: #686868,
+  menu: #e5e6e8,
+  pressed: #111,
+  filled: #171717,
+  border: #d5d7de,
+  error: #ad1825,
+  focus: #365aa9,
 );
+$fonts: (
+  heading: (
+    'Space Grotesk',
+    sans-serif,
+  ),
+  body: (
+    'Space Mono',
+    monospace,
+  ),
+);
+$layout: (
+  mobile: (
+    gap: 20px,
+    side: 20px,
+    cols: 2,
+    section: 64px,
+    hero: 568px,
+    banner: 200px,
+    catalog-gap: 40px,
+  ),
+  tablet: (
+    gap: 24px,
+    side: 72px,
+    cols: 6,
+    section: 120px,
+    hero: 992px,
+    banner: 400px,
+    catalog-gap: 56px,
+  ),
+  desktop: (
+    side: 120px,
+    cols: 12,
+    hero: 720px,
+    banner: 460px,
+  ),
+);
+$radius: 8px;
+$tracking: -1.5px;
+$content-width: 1020px;

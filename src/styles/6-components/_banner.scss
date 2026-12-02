@@ -1,15 +1,7 @@
 @use '../2-tools/media' as m;
 
 .c-banner {
-  height: 200px;
-
-  @include m.at(tablet) {
-    height: 400px;
-  }
-
-  @include m.at(desktop) {
-    height: 460px;
-  }
+  height: var(--banner);
 
   &__picture,
   &__image {
