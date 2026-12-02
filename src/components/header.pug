@@ -1,3 +1,5 @@
+include ../mixins/header
+include ../data/menu-links
 header#top.c-hero
   +picture(
     'hero-wide',
@@ -6,31 +8,13 @@ header#top.c-hero
     true,
   )
   .o-container.c-hero__inner
-    .c-header
-      a.c-header__logo(href='#top', aria-label='Nothing home')
-        include ../icons/logo.svg
-      a.c-header__phone(href='tel:+12345555555', aria-label='Call Nothing')
-        span.c-header__number +1 234 5555-55-55
-        include ../icons/phone.svg
-      a.c-header__toggle(href='#menu', aria-label='Open menu')
-        include ../icons/menu.svg
+    +top-bar
     h1.c-hero__title Bring joy back to the everyday
 nav#menu.c-menu(aria-label='Main navigation', tabindex='-1')
   .o-container
-    .c-header
-      a.c-header__logo(href='#top', aria-label='Nothing home')
-        include ../icons/logo.svg
-      a.c-header__toggle(href='#top', aria-label='Close menu')
-        include ../icons/close.svg
+    +top-bar(true)
     ul.c-menu__links
-      -
-        const itemItems = [
-          { text: 'Products', url: '#recommended' },
-          { text: 'Store', url: '#store' },
-          { text: 'Login', url: 'https://nothing.tech/account/login' },
-          { text: 'Cart(0)', url: 'https://nothing.tech/cart' },
-        ]
-      each item in itemItems
+      each item in menuLinks
         li: a.c-menu__link(href=item.url)= item.text
     a.c-menu__number(href='tel:+12345555555') +1 234 5555-55-55
     a.c-menu__order(href='tel:+12345555555') Call to order

@@ -1,13 +1,9 @@
+include ../data/fields
 section#contact.o-container.c-section.c-contact
   h2 Contact us
   .o-grid
     form.c-contact__form(action='#contact', method='get')
-      -
-        const fieldItems = [
-          { key: 'name', type: 'text', label: 'Name' },
-          { key: 'email', type: 'email', label: 'Email' },
-        ]
-      each field in fieldItems
+      each field in fields
         label.u-visually-hidden(for=field.key)= field.label
         input.c-field(
           id=field.key,

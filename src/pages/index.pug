@@ -1,5 +1,12 @@
 extends ../layouts/main
 include ../mixins/picture
+block append meta
+  meta(
+    name='description',
+    content='Discover Nothing phones, wireless audio and accessories. Explore our design philosophy and contact our team.'
+  )
+block title
+  title Nothing — phones, audio and accessories
 block content
   include ../components/header
   main

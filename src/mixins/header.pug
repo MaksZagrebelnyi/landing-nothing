@@ -1,0 +1,16 @@
+mixin top-bar(open = false)
+  .c-header
+    a.c-header__logo(href='#top', aria-label='Nothing home')
+      include ../icons/logo.svg
+    unless open
+      a.c-header__phone(href='tel:+12345555555', aria-label='Call Nothing')
+        span.c-header__number +1 234 5555-55-55
+        include ../icons/phone.svg
+    a.c-header__toggle(
+      href=open ? '#top' : '#menu',
+      aria-label=open ? 'Close menu' : 'Open menu'
+    )
+      if open
+        include ../icons/close.svg
+      else
+        include ../icons/menu.svg
